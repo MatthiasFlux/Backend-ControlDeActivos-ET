@@ -20,3 +20,4 @@ Abre esta carpeta con JDK 17 y ejecuta **Backend completo** en IntelliJ. Consult
 | auditoria-service | 8094 | `/api/v2/bitacora` |
 | reportes-service | 8095 | `/api/v2/indicadores` |
 
+ 
