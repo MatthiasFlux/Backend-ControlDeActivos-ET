@@ -1,0 +1,27 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.14)
+
+2026-12-08T20:31:02.181-03:00  INFO 27968 --- [agenda-service] [           main] cl.torre.agenda.ReservaApplication       : Starting ReservaApplication v1 using Java 25.0.5.1 with PID 27968 (C:\Users\Maxiton\Desktop\backend\agenda-service\target\agenda-service-1.jar started by Maxiton in C:\Users\Maxiton\Desktop\backend\.local)
+2026-12-08T20:31:02.186-03:00  INFO 27968 --- [agenda-service] [           main] cl.torre.agenda.ReservaApplication       : The following 1 profile is active: "mysql"
+2026-12-08T20:31:05.381-03:00  INFO 27968 --- [agenda-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8089 (http)
+2026-12-08T20:31:05.408-03:00  INFO 27968 --- [agenda-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-08T20:31:05.409-03:00  INFO 27968 --- [agenda-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-12-08T20:31:05.494-03:00  INFO 27968 --- [agenda-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-08T20:31:05.496-03:00  INFO 27968 --- [agenda-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3185 ms
+2026-12-08T20:31:06.351-03:00  INFO 27968 --- [agenda-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-08T20:31:06.726-03:00  INFO 27968 --- [agenda-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1c30cb85
+2026-12-08T20:31:06.729-03:00  INFO 27968 --- [agenda-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-08T20:31:08.137-03:00  INFO 27968 --- [agenda-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8089 (http) with context path '/'
+2026-12-08T20:31:08.160-03:00  INFO 27968 --- [agenda-service] [           main] cl.torre.agenda.ReservaApplication       : Started ReservaApplication in 6.836 seconds (process running for 7.39)
+2026-12-08T20:31:08.644-03:00  INFO 27968 --- [agenda-service] [0.1-8089-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-08T20:31:08.644-03:00  INFO 27968 --- [agenda-service] [0.1-8089-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-08T20:31:08.645-03:00  INFO 27968 --- [agenda-service] [0.1-8089-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-08T20:31:08.942-03:00  INFO 27968 --- [agenda-service] [0.1-8089-exec-1] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 266 ms
+2026-12-08T20:36:35.124-03:00  INFO 27968 --- [agenda-service] [0.1-8089-exec-7] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 69 ms

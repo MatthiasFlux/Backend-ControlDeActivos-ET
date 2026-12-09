@@ -1,0 +1,2127 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.14)
+
+2026-12-08T20:30:35.907-03:00  INFO 6256 --- [mantenimiento-service] [           main] c.a.m.MantenimientoServiceApplication    : Starting MantenimientoServiceApplication v0.0.1-SNAPSHOT using Java 25.0.5.1 with PID 6256 (C:\Users\Maxiton\Desktop\backend\mantenimiento-service\target\mantenimiento-service-0.0.1-SNAPSHOT.jar started by Maxiton in C:\Users\Maxiton\Desktop\backend\.local)
+2026-12-08T20:30:35.912-03:00  INFO 6256 --- [mantenimiento-service] [           main] c.a.m.MantenimientoServiceApplication    : The following 1 profile is active: "mysql"
+2026-12-08T20:30:39.407-03:00  INFO 6256 --- [mantenimiento-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-08T20:30:39.962-03:00  INFO 6256 --- [mantenimiento-service] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 533 ms. Found 1 JPA repository interface.
+2026-12-08T20:30:42.111-03:00  INFO 6256 --- [mantenimiento-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8083 (http)
+2026-12-08T20:30:42.156-03:00  INFO 6256 --- [mantenimiento-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-08T20:30:42.157-03:00  INFO 6256 --- [mantenimiento-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-12-08T20:30:42.233-03:00  INFO 6256 --- [mantenimiento-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-08T20:30:42.235-03:00  INFO 6256 --- [mantenimiento-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 6197 ms
+2026-12-08T20:30:42.723-03:00  INFO 6256 --- [mantenimiento-service] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-08T20:30:42.991-03:00  INFO 6256 --- [mantenimiento-service] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.49.Final
+2026-12-08T20:30:43.104-03:00  INFO 6256 --- [mantenimiento-service] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-08T20:30:43.840-03:00  INFO 6256 --- [mantenimiento-service] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-08T20:30:43.898-03:00  INFO 6256 --- [mantenimiento-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-08T20:30:44.237-03:00  INFO 6256 --- [mantenimiento-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@29c25bbc
+2026-12-08T20:30:44.240-03:00  INFO 6256 --- [mantenimiento-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-08T20:30:44.379-03:00  INFO 6256 --- [mantenimiento-service] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.4.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-08T20:30:46.133-03:00  INFO 6256 --- [mantenimiento-service] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-08T20:30:46.259-03:00  INFO 6256 --- [mantenimiento-service] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-08T20:30:48.066-03:00  WARN 6256 --- [mantenimiento-service] [           main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-08T20:30:48.490-03:00  WARN 6256 --- [mantenimiento-service] [           main] .s.s.UserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 5076ec10-d6ba-4f07-b8a7-5342d96353c5
+
+This generated password is for development use only. Your security configuration must be updated before running your application in production.
+
+2026-12-08T20:30:48.506-03:00  INFO 6256 --- [mantenimiento-service] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-12-08T20:30:49.596-03:00  INFO 6256 --- [mantenimiento-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8083 (http) with context path '/'
+2026-12-08T20:30:49.627-03:00  INFO 6256 --- [mantenimiento-service] [           main] c.a.m.MantenimientoServiceApplication    : Started MantenimientoServiceApplication in 14.96 seconds (process running for 16.363)
+Hibernate: 
+    select
+        count(*) 
+    from
+        solicitud sm1_0
+2026-12-08T20:30:50.728-03:00  INFO 6256 --- [mantenimiento-service] [0.1-8083-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-08T20:30:50.728-03:00  INFO 6256 --- [mantenimiento-service] [0.1-8083-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-08T20:30:50.729-03:00  INFO 6256 --- [mantenimiento-service] [0.1-8083-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-08T20:30:51.145-03:00  INFO 6256 --- [mantenimiento-service] [0.1-8083-exec-2] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 359 ms
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+2026-12-08T20:36:34.707-03:00  INFO 6256 --- [mantenimiento-service] [0.1-8083-exec-7] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 94 ms
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    insert 
+    into
+        solicitud
+        (afecta_operatividad, descripcion, estado, fecha_actualizacion, fecha_creacion, observaciones_resolucion, oficina, orden_id, prioridad, recurso_id, recurso_nombre, solicitante_email, solicitante_id, solicitante_nombre, tecnico_asignado) 
+    values
+        (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc
+Hibernate: 
+    select
+        sm1_0.id,
+        sm1_0.afecta_operatividad,
+        sm1_0.descripcion,
+        sm1_0.estado,
+        sm1_0.fecha_actualizacion,
+        sm1_0.fecha_creacion,
+        sm1_0.observaciones_resolucion,
+        sm1_0.oficina,
+        sm1_0.orden_id,
+        sm1_0.prioridad,
+        sm1_0.recurso_id,
+        sm1_0.recurso_nombre,
+        sm1_0.solicitante_email,
+        sm1_0.solicitante_id,
+        sm1_0.solicitante_nombre,
+        sm1_0.tecnico_asignado 
+    from
+        solicitud sm1_0 
+    where
+        sm1_0.solicitante_email=? 
+    order by
+        sm1_0.fecha_creacion desc

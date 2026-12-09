@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Backend completo" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="cl.torre.arranque.BackendCompleto"/>
+    <module name="arranque"/>
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$"/>
+    <shortenClasspath name="ARGS_FILE"/>
+    <method v="2"><option name="Make" enabled="true"/></method>
+  </configuration>
+</component>

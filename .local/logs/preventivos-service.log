@@ -1,0 +1,27 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.14)
+
+2026-12-08T20:31:02.172-03:00  INFO 13880 --- [preventivos-service] [           main] cl.torre.preventivos.PlanApplication     : Starting PlanApplication v1 using Java 25.0.5.1 with PID 13880 (C:\Users\Maxiton\Desktop\backend\preventivos-service\target\preventivos-service-1.jar started by Maxiton in C:\Users\Maxiton\Desktop\backend\.local)
+2026-12-08T20:31:02.176-03:00  INFO 13880 --- [preventivos-service] [           main] cl.torre.preventivos.PlanApplication     : The following 1 profile is active: "mysql"
+2026-12-08T20:31:05.294-03:00  INFO 13880 --- [preventivos-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8088 (http)
+2026-12-08T20:31:05.322-03:00  INFO 13880 --- [preventivos-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-08T20:31:05.323-03:00  INFO 13880 --- [preventivos-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-12-08T20:31:05.399-03:00  INFO 13880 --- [preventivos-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-08T20:31:05.401-03:00  INFO 13880 --- [preventivos-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3086 ms
+2026-12-08T20:31:05.643-03:00  INFO 13880 --- [preventivos-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-08T20:31:06.012-03:00  INFO 13880 --- [preventivos-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@4346808
+2026-12-08T20:31:06.015-03:00  INFO 13880 --- [preventivos-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-08T20:31:07.836-03:00  INFO 13880 --- [preventivos-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8088 (http) with context path '/'
+2026-12-08T20:31:07.865-03:00  INFO 13880 --- [preventivos-service] [           main] cl.torre.preventivos.PlanApplication     : Started PlanApplication in 6.579 seconds (process running for 7.103)
+2026-12-08T20:31:08.070-03:00  INFO 13880 --- [preventivos-service] [0.1-8088-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-08T20:31:08.070-03:00  INFO 13880 --- [preventivos-service] [0.1-8088-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-08T20:31:08.072-03:00  INFO 13880 --- [preventivos-service] [0.1-8088-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-08T20:31:08.567-03:00  INFO 13880 --- [preventivos-service] [0.1-8088-exec-1] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 410 ms
+2026-12-08T20:36:35.039-03:00  INFO 13880 --- [preventivos-service] [0.1-8088-exec-1] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 75 ms

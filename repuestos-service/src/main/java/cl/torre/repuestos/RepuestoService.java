@@ -1,0 +1,17 @@
+package cl.torre.repuestos;
+
+import cl.torre.plataforma.*;
+import static cl.torre.plataforma.Datos.*;
+import java.util.*;
+import org.springframework.stereotype.Service;
+
+@Service
+public class RepuestoService extends Crud<RepuestoRequest> {
+    public RepuestoService(RepuestoRepository repo,Sesion sesion,Eventos eventos,Red red){
+        super(repo,sesion,eventos,red);
+    }
+    @Override protected void preparar(Map<String,Object> datos,Map<String,Object> anterior){
+        datos.put("nombre",datos.get("nombre").toString().trim());
+        datos.put("unidad",datos.get("unidad").toString().trim());
+    }
+}

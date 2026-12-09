@@ -1,0 +1,27 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.14)
+
+2026-12-08T20:30:52.731-03:00  INFO 17980 --- [ubicaciones-service] [           main] c.t.ubicaciones.UbicacionApplication     : Starting UbicacionApplication v1 using Java 25.0.5.1 with PID 17980 (C:\Users\Maxiton\Desktop\backend\ubicaciones-service\target\ubicaciones-service-1.jar started by Maxiton in C:\Users\Maxiton\Desktop\backend\.local)
+2026-12-08T20:30:52.738-03:00  INFO 17980 --- [ubicaciones-service] [           main] c.t.ubicaciones.UbicacionApplication     : The following 1 profile is active: "mysql"
+2026-12-08T20:30:56.046-03:00  INFO 17980 --- [ubicaciones-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8085 (http)
+2026-12-08T20:30:56.069-03:00  INFO 17980 --- [ubicaciones-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-08T20:30:56.070-03:00  INFO 17980 --- [ubicaciones-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-12-08T20:30:56.138-03:00  INFO 17980 --- [ubicaciones-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-08T20:30:56.139-03:00  INFO 17980 --- [ubicaciones-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3297 ms
+2026-12-08T20:30:56.389-03:00  INFO 17980 --- [ubicaciones-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-08T20:30:56.754-03:00  INFO 17980 --- [ubicaciones-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@2fd72332
+2026-12-08T20:30:56.757-03:00  INFO 17980 --- [ubicaciones-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-08T20:30:58.563-03:00  INFO 17980 --- [ubicaciones-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8085 (http) with context path '/'
+2026-12-08T20:30:58.590-03:00  INFO 17980 --- [ubicaciones-service] [           main] c.t.ubicaciones.UbicacionApplication     : Started UbicacionApplication in 6.8 seconds (process running for 7.357)
+2026-12-08T20:30:59.447-03:00  INFO 17980 --- [ubicaciones-service] [0.1-8085-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-08T20:30:59.448-03:00  INFO 17980 --- [ubicaciones-service] [0.1-8085-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-08T20:30:59.449-03:00  INFO 17980 --- [ubicaciones-service] [0.1-8085-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-08T20:30:59.768-03:00  INFO 17980 --- [ubicaciones-service] [0.1-8085-exec-2] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 289 ms
+2026-12-08T20:36:34.831-03:00  INFO 17980 --- [ubicaciones-service] [.1-8085-exec-10] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 55 ms

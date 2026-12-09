@@ -1,0 +1,17 @@
+CREATE TABLE IF NOT EXISTS tc_pendiente (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    servicio VARCHAR(64) NOT NULL,
+    cuerpo TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS tc_reservas (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    activoId BIGINT NOT NULL,
+    tecnicoId BIGINT NOT NULL,
+    inicio VARCHAR(500) NOT NULL,
+    fin VARCHAR(500) NOT NULL,
+    ocurrencia VARCHAR(500) UNIQUE,
+    planId BIGINT,
+    creado VARCHAR(40) NOT NULL
+);
+CREATE TABLE IF NOT EXISTS tc_reservas_lock (id BIGINT PRIMARY KEY);
+INSERT INTO tc_reservas_lock (id) SELECT 1 WHERE NOT EXISTS (SELECT id FROM tc_reservas_lock WHERE id=1);

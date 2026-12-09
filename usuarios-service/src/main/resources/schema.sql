@@ -1,0 +1,5 @@
+CREATE TABLE IF NOT EXISTS tc_pendiente (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    servicio VARCHAR(64) NOT NULL,
+    cuerpo TEXT NOT NULL
+);

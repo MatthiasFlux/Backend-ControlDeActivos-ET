@@ -1,0 +1,27 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.14)
+
+2026-12-08T20:31:11.223-03:00  INFO 10936 --- [inspecciones-service] [           main] c.t.inspecciones.InspeccionApplication   : Starting InspeccionApplication v1 using Java 25.0.5.1 with PID 10936 (C:\Users\Maxiton\Desktop\backend\inspecciones-service\target\inspecciones-service-1.jar started by Maxiton in C:\Users\Maxiton\Desktop\backend\.local)
+2026-12-08T20:31:11.229-03:00  INFO 10936 --- [inspecciones-service] [           main] c.t.inspecciones.InspeccionApplication   : The following 1 profile is active: "mysql"
+2026-12-08T20:31:14.306-03:00  INFO 10936 --- [inspecciones-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8092 (http)
+2026-12-08T20:31:14.341-03:00  INFO 10936 --- [inspecciones-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-08T20:31:14.342-03:00  INFO 10936 --- [inspecciones-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-12-08T20:31:14.419-03:00  INFO 10936 --- [inspecciones-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-08T20:31:14.420-03:00  INFO 10936 --- [inspecciones-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3092 ms
+2026-12-08T20:31:14.625-03:00  INFO 10936 --- [inspecciones-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-08T20:31:14.976-03:00  INFO 10936 --- [inspecciones-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@34be065a
+2026-12-08T20:31:14.978-03:00  INFO 10936 --- [inspecciones-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-08T20:31:16.867-03:00  INFO 10936 --- [inspecciones-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8092 (http) with context path '/'
+2026-12-08T20:31:16.899-03:00  INFO 10936 --- [inspecciones-service] [           main] c.t.inspecciones.InspeccionApplication   : Started InspeccionApplication in 6.545 seconds (process running for 7.093)
+2026-12-08T20:31:17.183-03:00  INFO 10936 --- [inspecciones-service] [0.1-8092-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-08T20:31:17.183-03:00  INFO 10936 --- [inspecciones-service] [0.1-8092-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-08T20:31:17.185-03:00  INFO 10936 --- [inspecciones-service] [0.1-8092-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-08T20:31:17.553-03:00  INFO 10936 --- [inspecciones-service] [0.1-8092-exec-2] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 316 ms
+2026-12-08T20:36:35.356-03:00  INFO 10936 --- [inspecciones-service] [0.1-8092-exec-7] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 65 ms

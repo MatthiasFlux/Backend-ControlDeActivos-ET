@@ -1,0 +1,14 @@
+CREATE TABLE IF NOT EXISTS tc_pendiente (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    servicio VARCHAR(64) NOT NULL,
+    cuerpo TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS tc_repuestos (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(500) NOT NULL,
+    unidad VARCHAR(500) NOT NULL,
+    minimo BIGINT NOT NULL,
+    creado VARCHAR(40) NOT NULL
+);
+CREATE TABLE IF NOT EXISTS tc_repuestos_lock (id BIGINT PRIMARY KEY);
+INSERT INTO tc_repuestos_lock (id) SELECT 1 WHERE NOT EXISTS (SELECT id FROM tc_repuestos_lock WHERE id=1);

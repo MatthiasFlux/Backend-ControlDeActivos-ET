@@ -1,0 +1,27 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.14)
+
+2026-12-08T20:31:02.157-03:00  INFO 14360 --- [movimientos-service] [           main] c.t.movimientos.MovimientoApplication    : Starting MovimientoApplication v1 using Java 25.0.5.1 with PID 14360 (C:\Users\Maxiton\Desktop\backend\movimientos-service\target\movimientos-service-1.jar started by Maxiton in C:\Users\Maxiton\Desktop\backend\.local)
+2026-12-08T20:31:02.168-03:00  INFO 14360 --- [movimientos-service] [           main] c.t.movimientos.MovimientoApplication    : The following 1 profile is active: "mysql"
+2026-12-08T20:31:05.422-03:00  INFO 14360 --- [movimientos-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8091 (http)
+2026-12-08T20:31:05.447-03:00  INFO 14360 --- [movimientos-service] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-08T20:31:05.447-03:00  INFO 14360 --- [movimientos-service] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.54]
+2026-12-08T20:31:05.532-03:00  INFO 14360 --- [movimientos-service] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-08T20:31:05.533-03:00  INFO 14360 --- [movimientos-service] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3237 ms
+2026-12-08T20:31:05.763-03:00  INFO 14360 --- [movimientos-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-08T20:31:06.171-03:00  INFO 14360 --- [movimientos-service] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@235b4cb8
+2026-12-08T20:31:06.174-03:00  INFO 14360 --- [movimientos-service] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-08T20:31:08.026-03:00  INFO 14360 --- [movimientos-service] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8091 (http) with context path '/'
+2026-12-08T20:31:08.050-03:00  INFO 14360 --- [movimientos-service] [           main] c.t.movimientos.MovimientoApplication    : Started MovimientoApplication in 6.716 seconds (process running for 7.264)
+2026-12-08T20:31:09.386-03:00  INFO 14360 --- [movimientos-service] [0.1-8091-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-08T20:31:09.386-03:00  INFO 14360 --- [movimientos-service] [0.1-8091-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-08T20:31:09.387-03:00  INFO 14360 --- [movimientos-service] [0.1-8091-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-08T20:31:09.703-03:00  INFO 14360 --- [movimientos-service] [0.1-8091-exec-2] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 287 ms
+2026-12-08T20:36:35.278-03:00  INFO 14360 --- [movimientos-service] [0.1-8091-exec-8] o.springdoc.api.AbstractOpenApiResource  : Init duration for springdoc-openapi is: 64 ms
