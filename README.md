@@ -1,3 +1,4 @@
+# Integrantes: Maximiliano Fuentes - Isidora Burgos - Matias Peirano
 # Backend Spring Boot
 
 Abre esta carpeta con JDK 17 y ejecuta **Backend completo** en IntelliJ. Consulta el [manual](../README.md).
